@@ -40,7 +40,7 @@ Learned teamwork, communication, and handling a full project from start to finis
 
 ## 📫 Contact
 - **Email:** suvijak.okumura@gmail.com  
-- **LinkedIn:** [*add your link here*  ](https://www.linkedin.com/in/suvijak-okumura-416313399/)
+- **LinkedIn:** [*Suvijak Okumura*  ](https://www.linkedin.com/in/suvijak-okumura-416313399/)
 
 ---
 
