@@ -40,7 +40,7 @@ Learned teamwork, communication, and handling a full project from start to finis
 
 ## 📫 Contact
 - **Email:** suvijak.okumura@gmail.com  
-- **LinkedIn:** *add your link here*  
+- **LinkedIn:** [*Suvijak Okumura*  ](https://www.linkedin.com/in/suvijak-okumura-416313399/)
 
 ---
 
@@ -49,4 +49,3 @@ Learned teamwork, communication, and handling a full project from start to finis
 - Ran a marathon  
 - Competed in taekwondo  
 - Participated in a hackathon
-
