@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Suvijak Okumura
+# 👋 Hi, I'm Suvijak Okumura (Yu)
 
 🎓 First-year Computer Science student at Chulalongkorn University  
 🐍 Python enjoyer | Learning full-stack & AI | Fast learner  
@@ -17,7 +17,7 @@
 - **Languages:** Python  
 - **Tools:** GitHub, Pygame  
 - **Soft Skills:** Teamwork, communication, fast learner  
-- **Other Skills:** AI training (logo detection project)
+- **Other Skills:** Basic AI model training (image/logo detection project)
 
 ---
 
