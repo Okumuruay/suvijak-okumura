@@ -49,3 +49,5 @@ Learned teamwork, communication, and handling a full project from start to finis
 - Ran a marathon  
 - Competed in taekwondo  
 - Participated in a hackathon
+- 💬 Always open to learning new technologies
+- 🤝 Open to collaborating on beginner-friendly projects
