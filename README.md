@@ -12,7 +12,7 @@ Based in Bangkok, Thailand
 
 ---
 
-## 🛠 Skills
+## Skills
 - **Main Languages:** Python | Java | Kotlin
 - **Additional Languages:** javascript | Typescript | Html | CSS | SQL
 - **Tools:** GitHub, Pygame  
