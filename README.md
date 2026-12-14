@@ -1,60 +1,39 @@
-# Hi, I'm Suvijak Okumura, or you can call me Yu!
+# Hi, I'm Suvijak Okumura (Yu) 👋
 
-Second-year Computer Science student at Chulalongkorn University  
-Based in Bangkok, Thailand
+Second-year Computer Science student at **Chulalongkorn University** · Based in Bangkok, Thailand  
+*Ex-Full-Stack Intern @ Agoda | Focusing on Backend Software Engineering*
 
----
+### About Me
+- Started out exploring full-stack development and AI/data work, and realized I enjoy what happens under the hood the most—building reliable APIs, backend services, and scalable systems.
+- Most of my recent production work lives in private internship repositories, while this profile holds select university and hackathon projects.
+- Currently looking for **Summer 2027 Backend Software Engineering internships**.
 
-## About Me
-- Currently exploring **Data science**, **Python projects**, and **Machine learning**
-- I enjoy numbers, Probability and Statistics ,and how it could effect my life and the world around me, but I also enjoy building stuff that that people will use too.
-- I work well in a team setting with clear communication and work | life balance.
+### Experience
+**Software Engineering Intern — Agoda** *(Summer 2026)*
+- Engineered backend infrastructure, Kafka integrations, and automated PostgreSQL database cleanup jobs.
+- Built custom Claude AI tooling to auto-detect metrics and generate Grafana monitoring dashboards.
 
----
+**AI Training Intern — Dataxet** *(2024)*
+- Helped train computer vision models to detect TV program logos.
+- Collaborated with the team on data labeling workflows and model evaluation.
 
-## Skills
-- **Main Languages:** Python | Java | Kotlin
-- **Additional Languages:** javascript | Typescript | Html | CSS | SQL
-- **Tools:** GitHub, Pygame  
-- **Soft Skills:** Teamwork, communication, fast learner  
-- **Other Skills:** Basic AI model training (image/logo detection project)
+### Skills
+- **Languages:** Python, Java, Kotlin, TypeScript, JavaScript, SQL, HTML/CSS
+- **Backend & Infrastructure:** Kafka, PostgreSQL, Grafana, Git/GitHub *(add Docker / CI/CD here if you want)*
+- **Other:** AI/LLM Tooling, Rapid Prototyping, Pygame
 
----
+### Projects
+**CUGreenverse (Hackathon Prototype)**
+- Campus sustainability app that tracks how daily habits save energy.
+- **Role:** UX/UI Design & Frontend Development — built Figma wireframes, frontend components, and an AI-assisted rapid MVP.
 
-## Projects
-### Snakes & Ladders (Python + Pygame)
-A 3-person project where I worked on both:
-- Backend game logic  
-- UI and visuals using Pygame  
-Learned teamwork, communication, and handling a full project from start to finish.
-### CUGreenverse (Hackathon Prototype)
-A app that tracks how much your daily life save energy.
-* **Role:** UX/UI Design & Frontend Development
-* **Built:** Figma wireframes, frontend components, and AI-assisted rapid MVP prototyping for campus sustainability.
+**Snakes & Ladders (Python + Pygame)**
+- 3-person game project covering both core game logic and Pygame UI/visuals.
 
+### Fun Stuff
+- 🧗 Bouldering (around V3–V4, slabs are my strength)
+- ⚽ Football with friends (usually play on the wings)
 
----
-
-## Experience
-### AI Training Intern — Dataxet (2024)
-- Helped train AI to detect TV program logos  
-- Improved understanding of AI workflows  
-- Collaborated with a team on data labeling and communication
-### Backend Software Engineering Intern — Agoda (2024)
-- Engineered backend infrastructure, Kafka integrations, and automated PostgreSQL database cleanup jobs
-- Built custom Claude AI tools to auto-detect metrics and generate Grafana monitoring dashboards
-- Earned a contract extension for core infrastructure and developer productivity work (declined to resume university studies)
-  
-
----
-
-## Contact
-- **Email:** suvijak.okumura@gmail.com  
-- **LinkedIn:** [*Suvijak Okumura*  ](https://www.linkedin.com/in/suvijak-okumura-416313399/)
-
----
-
-## Fun Stuff
-- I like bouldering, currently around v3-4, my strenght is slabs though.
-- I play foorball from time to time with friends, I ususally play wings.
-
+### Contact
+- **Email:** suvijak.okumura@gmail.com
+- **LinkedIn:** [Suvijak Okumura](YOUR_LINKEDIN_URL_HERE)
